@@ -1,0 +1,3 @@
+1 - docker compose up -d --build (primeira vez)
+2 - docker compose up -d
+3 - abrir em http://localhost:8080
